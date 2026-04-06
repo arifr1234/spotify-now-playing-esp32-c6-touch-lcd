@@ -1,0 +1,7 @@
+menu "Spotify Configuration"
+    config SPOTIFY_HTTP_ENDPOINT
+        string "Spotify HTTP Endpoint"
+        default "httpbin.org"
+        help
+            Spotify HTTP Endpoint.
+endmenu
